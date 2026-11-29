@@ -1,2 +1,2 @@
-# Ziboux-
+# Zibouxé
 Profile repository
